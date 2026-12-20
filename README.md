@@ -8,6 +8,8 @@
   四次革命、ANI／AGI／ASI 三個智慧層級、判斷・創造・行動，到 AIoT 的三個例子。講義製作中。
 - **SVM（支援向量機）**：用最大間隔找到穩健的分類線　[[YouTube](https://youtu.be/nfSxrjc2TFg) | [圖文講義（草稿）](https://github.com/huangofalaYT/HuanGoFaLa-Playlist-AI2027/raw/main/AI2027-SVM/AI2027-SVM-book.pdf) | [說明](AI2027-SVM/AI2027-SVM-README.md)]
   最大間隔、數學直覺，到 kernel 與實作。
+- **深度學習（全景篇）**：從一個神經元到生成模型與前沿　[[YouTube](https://youtu.be/wXqbEIwu9gQ) | [PPT](https://github.com/huangofalaYT/HuanGoFaLa-Playlist-AI2027/raw/main/AI2027-%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92/AI2027-%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92-slides.pdf) | [PDF 講義](https://github.com/huangofalaYT/HuanGoFaLa-Playlist-AI2027/raw/main/AI2027-%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92/AI2027-%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92-handout.pdf) | [PPTX](https://github.com/huangofalaYT/HuanGoFaLa-Playlist-AI2027/raw/main/AI2027-%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92/AI2027-%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92-slides.pptx) | [說明](AI2027-深度學習/AI2027-深度學習-README.md)]
+  神經元、訓練迴圈、架構演進、生成方法與前沿，6 分鐘看全景。
 
 -----------------
 
